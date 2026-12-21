@@ -44,7 +44,7 @@ export default function CustomerLayout() {
   const handleLogout = () => {
     localStorage.removeItem("token");
     localStorage.removeItem("user");
-    navigate("/login", { replace: true });
+    navigate("/", { replace: true });
   };
 
   const sidebarContent = (

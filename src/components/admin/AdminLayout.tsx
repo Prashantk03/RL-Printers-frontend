@@ -60,7 +60,7 @@ export default function AdminLayout() {
         localStorage.removeItem("token");
         localStorage.removeItem("user");
 
-        navigate("/login", { replace: true });
+        navigate("/", { replace: true });
     };
 
     return (

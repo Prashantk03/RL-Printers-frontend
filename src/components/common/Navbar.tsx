@@ -62,7 +62,7 @@ const Navbar = () => {
     setUser(null);
     setAccountMenu(false);
 
-    navigate("/login");
+    navigate("/");
   };
 
   const isAdmin = user?.role === "admin";
