@@ -6,8 +6,6 @@ A modern, responsive printing services website built with **React, TypeScript, a
 
 🌐 **Frontend:** https://rl-printers-frontend.vercel.app/
 
-🔗 **Backend API:** https://rl-printers-backend.onrender.com
-
 ## Features
 
 ### Public Website
