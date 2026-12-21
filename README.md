@@ -1,73 +1,92 @@
-# React + TypeScript + Vite
+# RL Printers – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive printing services website built with **React, TypeScript, and Vite**. The platform allows customers to explore printing services, submit enquiries, upload design files, manage quotations, and track their orders through a customer portal.
 
-Currently, two official plugins are available:
+## Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Frontend:** https://rl-printers-frontend.vercel.app/
 
-## React Compiler
+🔗 **Backend API:** https://rl-printers-backend.onrender.com
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+### Public Website
+- Responsive and user-friendly interface.
+- Printing services and business information.
+- Enquiry submission for printing requirements.
+- Support for guest and registered customer enquiries.
+- Optional printing size selection (A0–A4 and custom dimensions).
+- Support for multiple measurement units, including inches, centimetres, feet, and metres.
+- Optional design file attachment (PDF and supported image formats).
+- Form validation and user-friendly notifications.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Customer Portal
+- Customer registration and login.
+- Email OTP verification.
+- View and manage customer profile.
+- View received quotations.
+- Accept quotations and create orders.
+- Track order status.
+- View order details.
+- Update account settings and change password.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Admin Panel
+- Secure admin access.
+- Dashboard for managing business activities.
+- Manage customer enquiries.
+- View enquiry details and uploaded files.
+- Create and manage quotations.
+- Send quotations to customers.
+- Manage customer orders and related workflows.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Technology Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+| Technology | Purpose |
+|---|---|
+| React | Frontend UI |
+| TypeScript | Type safety |
+| Vite | Development and build tool |
+| Tailwind CSS | Styling and responsive design |
+| React Router DOM | Client-side routing |
+| Axios | API communication |
+| React Hook Form | Form management |
+| Zod | Form validation |
+| React Hot Toast | Notifications |
+| React Icons | Icons |
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Backend Integration
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+The frontend communicates with the backend through REST APIs using Axios.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Main integrations include:
+- Authentication and OTP verification.
+- Customer profile management.
+- Enquiry submission.
+- File uploads.
+- Quotation management.
+- Order creation and tracking.
+- Customer dashboard data.
+
+JWT-based authentication is used for protected customer and admin functionality.
+
+## Deployment
+
+The frontend is deployed using **Vercel**.
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- Environment variable: `VITE_API_URL`
+
+## Security Considerations
+
+- Protected routes for authenticated users.
+- Role-based access for customer and admin sections.
+- JWT token-based API authentication.
+- Environment variables for configuration.
+- Client-side form validation.
+
+---
+
+**RL Printers** – Professional Printing Solutions.
+
+Developed with React, TypeScript, and modern web technologies.
